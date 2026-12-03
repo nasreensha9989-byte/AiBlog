@@ -246,6 +246,13 @@
             line-height: 1.8;
             color: #4a4543;
         }
+.hero-flowers {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
 
         /* Responsive Adapters for Mobile Devices */
         @media (max-width: 900px) {
@@ -393,6 +400,7 @@
                 <div class="post-content">
                     {{ post.content }}
                 </div>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
                
 <form
     action="/delete/{{ post.id }}"
