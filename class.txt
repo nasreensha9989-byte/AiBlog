@@ -1,0 +1,44 @@
+D:\vishu\Training\assignmentrepo\NRIAssignments>git add .
+ 
+D:\vishu\Training\assignmentrepo\NRIAssignments>git status
+
+On branch main
+
+Your branch is up to date with 'origin/main'.
+ 
+Changes to be committed:
+
+  (use "git restore --staged <file>..." to unstage)
+
+        new file:   ProjectDoc.txt
+ 
+ 
+D:\vishu\Training\assignmentrepo\NRIAssignments>git commit -m "initial commit"
+
+[main 97bef29] initial commit
+
+1 file changed, 1 insertion(+)
+
+create mode 100644 ProjectDoc.txt
+ 
+D:\vishu\Training\assignmentrepo\NRIAssignments>git push
+
+Enumerating objects: 4, done.
+
+Counting objects: 100% (4/4), done.
+
+Delta compression using up to 12 threads
+
+Compressing objects: 100% (2/2), done.
+
+Writing objects: 100% (3/3), 302 bytes | 302.00 KiB/s, done.
+
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+
+To https://github.com/vishumodidev/NRIAssignments.git
+
+   eac4806..97bef29  main -> main
+ 
+D:\vishu\Training\assignmentrepo\NRIAssignments>
+
+ 

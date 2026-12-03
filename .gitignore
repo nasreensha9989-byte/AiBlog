@@ -1,0 +1,6 @@
+
+__pycache__/
+*.py[cod]
+.env
+.venv/
+blog_database.db
