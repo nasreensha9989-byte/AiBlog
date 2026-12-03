@@ -300,6 +300,47 @@
 .delete-form{
     margin-top:25px;
 }
+.hero {
+    background-color: var(--cream-bg);
+    background-image: url('/roses.png');
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: contain;
+    padding: 120px 8% 120px 38%;
+    box-sizing: border-box;
+    position: relative;
+    border-bottom: 1px solid rgba(212, 122, 132, 0.15);
+}
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 150px 20px 45px 20px;
+        background-position: top center;
+        background-size: min(100%, 420px) auto;
+        text-align: center;
+    }
+    .hero::after {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 18px;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .main-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 30px auto 60px auto;
+        padding: 0 16px;
+    }
+    .form-card {
+        position: static;
+        padding: 28px 20px;
+    }
+    .blog-post {
+        padding: 24px 20px;
+    }
+}
  
     </style>
 </head>
@@ -398,9 +439,8 @@
 
                 <div class="post-content">
                     {{ post.content }}
-                </div>
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
-               
+                </div>   
+<meta name="viewport">            
 <form
     action="/delete/{{ post.id }}"
     method="post"
